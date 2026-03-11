@@ -1,0 +1,10 @@
+flask
+sentence-transformers
+torch
+transformers
+sumy
+PyPDF2
+pandas
+scikit-learn
+nltk
+gunicorn
